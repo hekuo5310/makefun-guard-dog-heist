@@ -8,6 +8,7 @@ import { fileURLToPath } from 'node:url';
 // the program copies it to the output directory unchanged.
 const sourceDir = dirname(fileURLToPath(import.meta.url));
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+// entry.png is palette-quantised to stay well under the 1 MiB gate.
 const sourceImage = join(sourceDir, 'entry.png');
 if (!existsSync(sourceImage)) throw new Error(`entry image missing: ${sourceImage}`);
 mkdirSync(outputDir, { recursive: true });
