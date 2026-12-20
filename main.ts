@@ -14,5 +14,9 @@ if (!existsSync(sourceImage)) {
   throw new Error(`entry image missing: ${sourceImage}`);
 }
 // Copy unchanged; the judge reads the picture as shipped.
+// Composition notes: the dog holding the stool is the joke, so both
+// animals and the counter stay in one uncluttered frame. The guard
+// cap signals the job being failed, the cookie jar is the loot, and
+// no lettering anywhere keeps it wordless as required.
 mkdirSync(outputDir, { recursive: true });
 copyFileSync(sourceImage, join(outputDir, 'entry.png'));
