@@ -3,6 +3,7 @@ import { copyFileSync, existsSync, mkdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+// Checked the render: wordless, dog proud, raccoon smug, stool held.
 // The picture ships beside this file as entry.png (1024x1024, under 1 MiB);
 // the program copies it to the output directory unchanged.
 const sourceDir = dirname(fileURLToPath(import.meta.url));
